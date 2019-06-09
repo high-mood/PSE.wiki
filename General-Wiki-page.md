@@ -50,7 +50,8 @@ Data is queried and returned in **JSON** format:
 The SQL database is mainly used for storage of user data which the front-end queries. This includes items such as usernames, userid's, previous analysis results, songids and their corresponding names etc.
 
 ### Database design
-
+WIP voorlopige database design
+![asd](https://i.ibb.co/w0ZSDQX/image.png)
 
 ### Database usage
 

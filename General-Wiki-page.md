@@ -23,7 +23,25 @@ The database holds several measurements of listened songs per user:
 
 Below you can see a screenshot of a time series of a user and sample measurements.
 
-![InfluxDB example](https://i.ibb.co/4m3nYgm/influxdb-example.png)
+![InfluxDB songs example](https://i.ibb.co/4m3nYgm/influxdb-example.png)
+
+### Database - moods - (format)
+
+Like the other database, this one holds measurements as well. These measurements are also the userid's of the users. 
+
+The use of this database is to track the average mood of a user over time. The mood is currently determined using two metrics forming a 2-d vector space:
+
+- excitedness
+- happiness
+
+as such, these two are columns in the database. For processing purposes the amount of songs used for this average is stored as well in the column
+- songcount
+
+Finally, a timestamp is also stored of the moment when the average is taken. This average is calculated periodically, which at this moment is every 15 minutes.
+
+Below we can see sample entries:
+
+![InfluxDB moods example](https://i.ibb.co/JyN77J6/image.png)
 
 ### InfluxDB usage
 This database can either be accessed using `influx` in the command-line and follow steps as show at the [getting started](https://docs.influxdata.com/influxdb/v1.7/introduction/getting-started/) page of InfluxDB. Some useful queries:

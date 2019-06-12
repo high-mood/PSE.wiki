@@ -44,7 +44,7 @@ Below we can see sample entries:
 ![InfluxDB moods example](https://i.ibb.co/JyN77J6/image.png)
 
 ### InfluxDB usage
-This database can either be accessed using `influx` in the command-line and follow steps as show at the [getting started](https://docs.influxdata.com/influxdb/v1.7/introduction/getting-started/) page of InfluxDB. Some useful queries:
+This database can either be accessed using `start_influx.sh` in the PSE-Backend folder. This automatically authenticates you. Follow steps as shown at the [getting started](https://docs.influxdata.com/influxdb/v1.7/introduction/getting-started/) page of InfluxDB. Some useful queries:
 - `show databases`
 - `use <database name>`
 - `show measurements`
@@ -53,7 +53,7 @@ This is useful for quick checking of the database.
 
 However the main usage of the database is through the [python client](https://github.com/influxdata/influxdb-python). There is a good getting started guide [here](https://www.influxdata.com/blog/getting-started-python-influxdb/). 
 A client is made:
-`client = InfluxDBClient(host, port)`
+`client = InfluxDBClient(host, port, username, password)`
 
 A database is selected:
 `client.switch_database('database')`
@@ -68,11 +68,18 @@ Data is queried and returned in **JSON** format:
 The SQL database is mainly used for storage of user data which the front-end queries. This includes items such as usernames, userid's, previous analysis results, songids and their corresponding names etc.
 
 ### Database design
-WIP voorlopige database design
-![asd](https://i.ibb.co/w0ZSDQX/image.png)
+
+The current SQL Database design is as follows:
+
+![SQL Database design](https://i.ibb.co/7JhhJsB/image.png)
 
 ### Database usage
 
+The SQL database can be started using the `start_sql.sh` script in the PSE-Backend folder. Next, we can select our database using `use highmood`, as _highmood_ is our database name. From here we can execute any SQL query for addition, removal and manipulation of data or simply the viewing of the database structure.
+
+Outside of the MariaDB interface using MySQL, we can also access this database from python. When working inside the _Flask_ app, we import `db` from `app` to be able to make a connection.
+
+When reading the docs it becomes apparent that classes can be made per table and we can specify queries to use in the database.
 
 # Front-end
 

@@ -84,8 +84,10 @@ Lastly study songs are classified as figure 4:
 * maximal speechiness: 0.1
 
 By giving back recommendations based on the classified parameters, songs within a certain event can be recommended by Spotify. 
+
 ![](https://github.com/SkylarGeeta/Pictures/blob/master/photo5816533626559508725.jpg)
 _Figure 1: Legend of parameter graphs_
+
 ![](https://github.com/SkylarGeeta/Pictures/blob/master/photo5816533626559508726.jpg)
 _Figure 2: Parameter graph of 70 dance songs._
 ![](https://github.com/SkylarGeeta/Pictures/blob/master/photo5816533626559508724.jpg)

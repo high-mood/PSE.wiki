@@ -16,11 +16,11 @@ The Spotify API gets the five most recently listened to songs and uses this to f
 
 ### Mood determination
 Based on the excitedness and happiness values five moods can be determined:
-* excited: excitedness - 10, happiness - 10
-* mellow: excitedness - -10, happiness - 10
-* angry: excitedness - 10, happiness - -10
-* sad: excitedness - -10, happiness - -10
-* neutral: excitedness - current excitedness of user, happiness - current happiness of user
+* excited: excitedness   -   10, happiness   -   10
+* mellow: excitedness   -   -10, happiness   -   10
+* angry: excitedness   -   10, happiness   -   -10
+* sad: excitedness   -   -10, happiness   -   -10
+* neutral: excitedness   -   current excitedness of user, happiness   -   current happiness of user
 
 ### Usage
 The function can be called with the API.

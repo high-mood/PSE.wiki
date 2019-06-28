@@ -84,8 +84,7 @@ Lastly study songs are classified as figure 4:
 * maximal speechiness: 0.1
 
 By giving back recommendations based on the classified parameters, songs within a certain event can be recommended by Spotify. 
-![](https://drive.google.com/file/d/1YrzWysYzr0UXuQEyfnRgKOJgiWtbWq20/view?usp=sharing)
-
+![](https://github.com/SkylarGeeta/Pictures/blob/master/Dance.png)
 ### Usage
 The function can be called with the API RecommendationMetric.
 

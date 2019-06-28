@@ -5,7 +5,7 @@ To classify a user's mood, songs need to be analysed and be given a mood. Calcul
 The analysis is written in Python.
 
 #### Training set
-The training set used in the mood algorithm has been determined by The University of Utrecht in their paper _Dataset on Induced Musical Emotion from Game with a Purpose Emotify_.
+The training set used in the mood algorithm has been determined by The University of Utrecht in their paper _A. Aljanaki, F. Wiering, R. C. Veltkamp. Studying emotion induced by music through a crowdsourcing game. Information Processing & Management, 2015_.
 A prediction is made using the training set and songs which need to be classified. 
 
 #### Flow

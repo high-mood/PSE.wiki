@@ -80,7 +80,3 @@ The SQL database can be started using the `start_sql.sh` script in the PSE-Backe
 Outside of the MariaDB interface using MySQL, we can also access this database from python. When working inside the _Flask_ app, we import `db` from `app` to be able to make a connection.
 
 When reading the docs it becomes apparent that classes can be made per table and we can specify queries to use in the database.
-
-# Front-end
-
-# Analysis

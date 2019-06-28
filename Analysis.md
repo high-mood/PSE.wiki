@@ -1,6 +1,20 @@
 # Analysis
 
 ## Mood analysis
+To classify a user's mood, songs need to be analysed and be given a mood. Calculating the mood of a song might seem simple for humans, but moods turn out to be very difficult to determine. Personal preferences highly influence moods. These preferences can not be calculated in while determining the mood of a single song for a single individual. To solve this problem, a learning mood analysis algorithm was created. Using a researched training set, excitedness and happiness from songs can be classified. 
+The analysis is written in Python.
+
+#### Training set
+The training set used in the mood algorithm has been determined by The University of Utrecht in their paper _Dataset on Induced Musical Emotion from Game with a Purpose Emotify_.
+A prediction is made using the training set and songs which need to be classified. 
+
+#### Flow
+Firstly the training set is loaded in. Using these sets and Gradient Boosting, the excitedness and happiness are predicted. Gradient Boosting is mostly used as ranking machine learning classifier, which makes it useful when ranking songs by their moods given many parameters. 
+
+#### Feedback
+Because the training set is small, the predictions can vary quite a bit. For this reason, song feedback is implemented. Using user feedback about the mood of a song, the set can be retrained and can become more accurate. The user gives the mood of a song in their history if they feel that is has been wrongly classified. If the user thinks a song is happier than the analysis indicated, they can change it to the desired happiness. 
+
+
 
 ## Song recommendation
 

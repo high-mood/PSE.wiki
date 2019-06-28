@@ -6,4 +6,4 @@ For full documentation of the API (Swagger) see the  [API documentation](http://
 
 
 ## Full API screenshot for convenience
-![](https://nextcloud.diallom.com/s/oZsKgMkoyqbXGyi/preview)
+![](https://nextcloud.diallom.com/s/HnMdHQHYaXL5XXi/preview)

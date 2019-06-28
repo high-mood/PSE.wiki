@@ -16,6 +16,6 @@ Contains the full history or favorite songs in a scroll window. By selecting a s
 ##### Recommendations
 Contains a button to select a mood or theme. Based on this and the listening history of the user song recommendations are generated. 
 
-### Analytics
+##### Analytics
 Contains a graph that shows the features, excitedness and happiness of songs along with buttons to select which features to show in the graph. The features can be shown as averages per day, hour or per song. The days, songs or time frame to examine.
 

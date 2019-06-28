@@ -86,6 +86,7 @@ Lastly study songs are classified as figure 4:
 By giving back recommendations based on the classified parameters, songs within a certain event can be recommended by Spotify. 
 
 ![](https://github.com/SkylarGeeta/Pictures/blob/master/photo5816533626559508725.jpg)
+
 _Figure 1: Legend of parameter graphs_
 
 ![](https://github.com/SkylarGeeta/Pictures/blob/master/photo5816533626559508726.jpg)

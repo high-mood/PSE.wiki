@@ -9,7 +9,7 @@ The training set used in the mood algorithm has been determined by The Universit
 A prediction is made using the training set and songs which need to be classified. 
 
 #### Flow
-Firstly the training set is loaded in. Using these sets and Gradient Boosting, the excitedness and happiness are predicted. Gradient Boosting is mostly used as ranking machine learning classifier, which makes it useful when ranking songs by their moods given many parameters. 
+Firstly the training set is loaded in. Using these sets and Gradient Boosting, the excitedness and happiness are predicted. Gradient Boosting is mostly used as ranking machine learning classifier, which makes it useful when ranking songs by their moods given many parameters. Moods are classified from -10 to 10 with 10 being the most happy/excited and -10 being the most sad/unexcited.
 
 #### Feedback
 Because the training set is small, the predictions can vary quite a bit. For this reason, song feedback is implemented. Using user feedback about the mood of a song, the set can be retrained and can become more accurate. The user gives the mood of a song in their history if they feel that is has been wrongly classified. If the user thinks a song is happier than the analysis indicated, they can change it to the desired happiness. 
